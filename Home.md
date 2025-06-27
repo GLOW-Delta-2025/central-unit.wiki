@@ -11,9 +11,7 @@ Welcome to the GitHub Wiki for the *Echoes of Tomorrow* project, part of GLOW Ei
 - [Development Guidelines](#development-guidelines)
 - [Branching Strategy](#branching-strategy)
 - [Pull Request Process](#pull-request-process)
-- [Code Style and Linting](#code-style-and-linting)
 - [Documentation Standards](#documentation-standards)
-- [Security & Access Control](#security--access-control)
 - [Onboarding New Team Members](#onboarding-new-team-members)
 
 ---
@@ -118,15 +116,6 @@ Each repository contains:
 - `README.md`: Installation, setup, usage
 - `/documentation/`: Diagrams, architecture, instructions
 - This **Wiki**: General structure, team-wide practices
-
----
-
-## Security & Access Control
-
-- Only project members can push or merge.
-- `main` and `develop` branches are protected.
-- Sensitive data (e.g., API keys) must **not** be committed.
-- Use `.env` or `secrets.json` files and exclude via `.gitignore`.
 
 ---
 
