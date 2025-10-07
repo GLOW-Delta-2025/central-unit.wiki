@@ -27,7 +27,7 @@ Make sure you have the following installed:
 ### Local Setup
 
 ```bash
-git clone https://github.com/fontysdelta/echoes-central-unit.git
+git clone https://github.com/fontysdelta/echoes-master.git
 
 ```
 
@@ -39,7 +39,7 @@ git clone https://github.com/fontysdelta/echoes-central-unit.git
 
 | Repository     | Description                                  |
 |----------------|----------------------------------------------|
-| `central-unit` | Python-based backend server and logic        |
+| `master`       | Python-based backend server and logic        |
 | `arms`         | Microcontroller (C++) logic for LED control  |
 | `dashboard`    | Web-based UI for monitoring and interaction  |
 
